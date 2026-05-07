@@ -1,0 +1,63 @@
+.home{
+    .mainposter{
+        height: 85vh;
+        width: 95%;
+        margin: auto;
+        background: url('../Images/posters/Desktop_B1.avif') no-repeat center/cover;
+    }
+    .cat1{
+        margin: auto;
+        height: 60vh;
+        width: 95%;
+        h2{
+            padding: 10px;
+        }
+        .con{
+            height: 83%;
+
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            .box1,.box2,.box3,.box4{
+                height: 100%;
+                width: 23%;
+
+            }
+            .box1{
+                background: url('../Images/posters/a1.avif') no-repeat center/cover;
+            }
+            .box2{
+                background: url('../Images/posters/a2.avif') no-repeat center/cover;
+            }
+            .box3{
+                background: url('../Images/posters/a3.avif') no-repeat center/cover;
+            }
+            .box4{
+                background: url('../Images/posters/a4.avif') no-repeat center/cover;
+            }
+
+        }
+    }
+    .poster2,.poster3,.poster4,.poster5{
+        height: 80vh;
+        width: 95%;
+        margin: auto;
+        margin-bottom:100px ;
+    }
+    .poster2{
+        background: url('../Images/posters/Desktop_B2.avif') no-repeat center/cover;
+    }
+    .poster3{
+         height: 120vh;
+         background: url('../Images/posters/Desktop_B3.avif') no-repeat center/cover;
+    }
+    .poster4{
+        height: 210vh;
+         background: url('../Images/posters/D4.avif') no-repeat center/cover;
+    }
+    .poster5{
+        height: 300px;
+        background: url('../Images/posters/D5.avif') no-repeat center/cover;
+
+    }
+}

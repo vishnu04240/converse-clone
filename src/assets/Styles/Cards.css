@@ -1,0 +1,86 @@
+.box{
+            border: solid 1px rgba(128, 128, 128, 0.537);
+            height: 420px;
+            width: 300px;
+            margin: auto;
+            
+            .image{
+                height: 70%;
+                width: 100%;
+
+                img{
+                    height: 100%;
+                    width: 100%;
+                }
+
+            }
+            .details{
+                height: 30%;
+                width: 100%;
+                .part1{
+                    height: 40%;
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    .det{
+                        height: 100%;
+                        width: 70%;
+                        display: flex;
+                        justify-content:center ;
+                        align-items: center;
+                        h4{
+                            padding-left: 10px;
+                        }
+                    }
+                    .price{
+                        height: 100%;
+                        width: 30%;
+                        display: flex;
+                        justify-content:center ;
+                        align-items: center;
+
+                    }
+
+                }
+                .part2{
+                    height: 30%;
+                    width: 100%;
+                    display: flex;
+
+                    .pt1{
+                        height: 100%;
+                        width: 70%;
+                        h4{
+                            padding: 10px;
+                        }
+                    }
+                    .pt2{
+                        height: 100%;
+                        width: 30%;
+                            
+                    }
+                }
+                .part3{
+                    height: 30%;
+                    width: 100%;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center ;
+                        button{
+                            height: 95%;
+                            width: 96%;
+                            background-color: black;
+                            color: white;
+                            border-radius: 5px;
+                            margin: auto;
+
+
+                        }
+                        
+
+                    }
+                    
+
+                }
+            }

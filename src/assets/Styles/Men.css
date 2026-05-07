@@ -1,0 +1,46 @@
+.wposter{
+    height: 200px;
+    width: 95%;
+    background: url('../Images/posters/Women_High_top.png') no-repeat ;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: white;
+    margin-bottom: 100px;
+    margin-top: 20px;
+}
+.mposter{
+    height: 200px;
+    width: 95%;
+    background: url('../Images/posters/Men_s_All_Sneakers_1.png') no-repeat ;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: white;
+    margin-bottom: 100px;
+    margin-top: 20px;
+}
+.Aposter{
+    height: 200px;
+    width: 95%;
+    background: url('../Images/posters/All_Converse_Sneakers_1.png') no-repeat ;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: white;
+    margin-bottom: 100px;
+    margin-top: 20px;
+}
+.men{
+    height: 100%;
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    row-gap: 40px;
+}
